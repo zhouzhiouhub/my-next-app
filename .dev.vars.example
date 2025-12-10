@@ -1,0 +1,15 @@
+NEXTJS_ENV=development
+
+# 应用名称（仅示例）
+APP_NAME=YOUR_APP_NAME
+
+# SMTP 邮件发送配置（请替换为你自己的服务商信息）
+SMTP_HOST=smtp.example.com
+SMTP_PORT=465
+SMTP_USER=noreply@example.com
+SMTP_PASS=your-smtp-password
+SMTP_ENCRYPTION=ssl
+SMTP_FROM=noreply@example.com
+
+# Load .env.development* files when running `wrangler dev`
+NEXTJS_ENV=development

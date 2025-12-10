@@ -1,0 +1,43 @@
+/**
+ * Wrangler 示例配置（不包含任何真实环境信息）
+ * 使用方式：
+ *   1. 复制本文件为 wrangler.jsonc
+ *   2. 将占位符替换为你自己的 Cloudflare 账号、D1 数据库等真实配置
+ *   3. wrangler.jsonc 会被 .gitignore 忽略，不会提交到代码仓库
+ */
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "your-next-app",
+	"main": ".open-next/worker.js",
+	"compatibility_date": "2025-01-01",
+	"compatibility_flags": [
+		"nodejs_compat",
+		"global_fetch_strictly_public"
+	],
+	"assets": {
+		"binding": "ASSETS",
+		"directory": ".open-next/assets"
+	},
+	"observability": {
+		"enabled": true
+	},
+	"d1_databases": [
+		{
+			"binding": "YOUR_D1_BINDING",
+			"database_name": "your_d1_database_name",
+			"database_id": "your-d1-database-id",
+			"remote": true
+		}
+	],
+	"vars": {
+		"APP_NAME": "YOUR_APP_NAME",
+		"SMTP_HOST": "smtp.example.com",
+		"SMTP_PORT": "465",
+		"SMTP_USER": "noreply@example.com",
+		"SMTP_PASS": "your-smtp-password",
+		"SMTP_ENCRYPTION": "ssl",
+		"SMTP_FROM": "noreply@example.com"
+	}
+}
+
+
